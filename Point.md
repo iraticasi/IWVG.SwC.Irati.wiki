@@ -1,7 +1,7 @@
 Representa un punto de dos dimensiones.
 #### Funcionalidades
-* `double module()` para calcular el módulo.  
-* `double phase()` para calcular la fase.  
+* `double module()` calcula el módulo.  
+* `double phase()` calcula la fase.  
 * `translateOrigin(Point origin)` para cambiar de coordenadas.  
 * métodos `get` para obtener las coordenadas.  
 
