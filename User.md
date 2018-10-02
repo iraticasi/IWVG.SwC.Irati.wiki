@@ -5,4 +5,4 @@ Representa a un usuario, almacena un identificador, el nombre y apellido.
 * métodos `get` para obtener sus atributos.  
 
 #### Mejoras
-* `String upercaseName()` para òbtener el nombre en mayúsculas.
+* `String upercaseName()` para obtener el nombre en mayúsculas.
