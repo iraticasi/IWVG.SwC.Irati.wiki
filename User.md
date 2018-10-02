@@ -1,7 +1,7 @@
 Representa a un usuario, almacena un identificador, el nombre y apellido.
 #### Funcionalidades
-* `String fullName()` para obtener el nombre completo.  
-* `String initials()` para obtener las iniciales.  
+* `String fullName()` devuelve el nombre completo.  
+* `String initials()` devuelve las iniciales.  
 * métodos `get` para obtener sus atributos.  
 
 #### Mejoras
