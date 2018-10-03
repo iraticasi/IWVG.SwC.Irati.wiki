@@ -5,4 +5,4 @@ Representa una colección de valores decimales de tipo double.
 * `double sum()` calcula la suma de todos los decimales.  
 * `double higher()`devuelve el decimal más alto.  
 #### Mejoras
-* `double smaller()`devuelve el decimal más alto. 
+* `double lower()`devuelve el decimal más bajo. 
